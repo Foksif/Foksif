@@ -1,6 +1,5 @@
 
 # Hi i'm foksik!
-<3
 
 ---
 
